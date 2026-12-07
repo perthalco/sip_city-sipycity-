@@ -74,8 +74,8 @@ const I18N = {
     footerInfo: "Info",
     footerHours: "Hours",
     privacyPolicy: "Privacy policy",
-    hours24_7: "24/7 But mostly at night",
-    deliveryTime: "Delivery 30 min – 1.3 hour",
+    hours24_7: "10:00 am - 01:00 am",
+    deliveryTime: "Delivery 30-60 min",
   },
 };
 
