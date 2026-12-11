@@ -129,9 +129,6 @@ function applyTranslations() {
   if (heroTitle) {
     heroTitle.innerHTML = `${t("heroTitle1")}<br />${t("heroTitle2")} <span class="accent">${t("heroAccent")}</span>`;
   }
-  const heroText = $(".hero__text");
-  if (heroText) heroText.textContent = t("heroText");
-
   // Shop page controls
   const searchInput = $("#searchInput");
   if (searchInput) searchInput.placeholder = t("searchPlaceholder");
