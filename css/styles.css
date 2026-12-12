@@ -393,6 +393,7 @@ details p { color: var(--muted); margin: 12px 0 0; }
   .header__inner { gap: 10px; }
   .header__actions .contact-us { display: none; } /* keep cart visible on mobile */
   .hero { padding: 60px 0 46px; }
+  .hero__kicker { font-size: clamp(1.5rem, 7vw, 2rem); white-space: nowrap; }
   .section { padding: 44px 0; }
   .footer__grid { grid-template-columns: 1fr 1fr; }
   .shop-controls select { flex: 1; }
