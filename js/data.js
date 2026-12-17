@@ -151,15 +151,14 @@ const PRODUCTS = [
   // ---- Beer San Miguel Light (imported) ----
   { id: "id_sanmig", name: "Beer San Mig Light", cat: "beer", origin: "intl", img: "img/sanmig.jpg",
     variants: [
-      { pack: "Small",    img: "img/sanmig.jpg",    sizes: [ { ml: "330 ml", price: 95 } ] },
       { pack: "Big", img: "img/sanmig_big_bottle.png", sizes: [ { ml: "620 ml", price: 140 } ] },
     ] },
 
   // ---- Beer Heineken (imported) ----
-  { id: "id_heineken", name: "Beer Heineken", cat: "beer", origin: "intl", img: "img/heineken.jpg",
+  { id: "id_heineken", name: "Beer Heineken", cat: "beer", origin: "intl", img: "img/BeerHeineken330.png",
     variants: [
-      { pack: "Bottle", sizes: [ { ml: "330 ml", price: 90 }, { ml: "620 ml", price: 140 } ] },
-      { pack: "Can",    sizes: [ { ml: "490 ml", price: 130 } ] },
+      { pack: "Bottle", sizes: [ { ml: "330 ml", price: 90, img: "img/BeerHeineken330.png" }, { ml: "620 ml", price: 140, img: "img/heineken620.jpg" } ] },
+      { pack: "Can",    sizes: [ { ml: "490 ml", price: 130, img: "img/heineken-can-500.png" } ] },
     ] },
 
   // ---- Beer Hoegaarden (imported) ----
@@ -169,24 +168,24 @@ const PRODUCTS = [
     ] },
 
   // ---- Beer Singha ----
-  { id: "id_singha", name: "Beer Singha", cat: "beer", origin: "thai", img: "img/singha.png",
+  { id: "id_singha", name: "Beer Singha", cat: "beer", origin: "thai", img: "img/singha-330.png",
     variants: [
-      { pack: "Can",    sizes: [ { ml: "330 ml", price: 80 },  { ml: "490 ml", price: 120 } ] },
-      { pack: "Bottle", sizes: [ { ml: "330 ml", price: 80 },  { ml: "630 ml", price: 130 } ] },
+      { pack: "Can",    sizes: [ { ml: "490 ml", price: 120, img: "img/490-Singha.jpg" } ] },
+      { pack: "Bottle", sizes: [ { ml: "330 ml", price: 80, img: "img/singha-330.png" },  { ml: "630 ml", price: 130, img: "img/singha-bottle-620.png" } ] },
     ] },
 
   // ---- Chang Classic Beer ----
-  { id: "id_chang", name: "Chang Classic Beer", cat: "beer", origin: "thai", img: "img/chang.png",
+  { id: "id_chang", name: "Chang Classic Beer", cat: "beer", origin: "thai", img: "img/Chang-Beer-Bottle-330.jpg",
     variants: [
-      { pack: "Can",    sizes: [ { ml: "320 ml", price: 70 },  { ml: "490 ml", price: 95 } ] },
-      { pack: "Bottle", sizes: [ { ml: "320 ml", price: 70 },  { ml: "620 ml", price: 110 } ] },
+      { pack: "Can",    sizes: [ { ml: "490 ml", price: 95, img: "img/chang-490.jpg" } ] },
+      { pack: "Bottle", sizes: [ { ml: "320 ml", price: 70, img: "img/Chang-Beer-Bottle-330.jpg" },  { ml: "620 ml", price: 110, img: "img/chang-beer-620ml-bottle.jpg" } ] },
     ] },
 
   // ---- Leo Beer ----
-  { id: "id_leo", name: "Leo Beer", cat: "beer", origin: "thai", img: "img/leo.png",
+  { id: "id_leo", name: "Leo Beer", cat: "beer", origin: "thai", img: "img/Leo-beer-330.png",
     variants: [
-      { pack: "Can",    sizes: [ { ml: "330 ml", price: 80 },  { ml: "490 ml", price: 95 } ] },
-      { pack: "Bottle", sizes: [ { ml: "330 ml", price: 80 },  { ml: "630 ml", price: 110 } ] },
+      { pack: "Can",    sizes: [ { ml: "490 ml", price: 95, img: "img/leo-490.jpg" } ] },
+      { pack: "Bottle", sizes: [ { ml: "330 ml", price: 80, img: "img/Leo-beer-330.png" },  { ml: "630 ml", price: 110, img: "img/leo_bottle_big.jpg" } ] },
     ] },
 
   // ---- White Wine Jacob's Creek Chardonnay (imported) ----
@@ -430,14 +429,14 @@ const PRODUCTS = [
   // ---- Beer Budweiser ----
   { id: "id_beer_budweiser", name: "Beer Budweiser", cat: "beer", origin: "intl", img: "img/beer-budweiser.webp",
     variants: [
-      { pack: "Can",    img: "img/beer-budweiser-can.webp", sizes: [ { ml: "330 ml", price: 89 }, { ml: "500 ml", price: 130 } ] },
-      { pack: "Bottle", img: "img/beer-budweiser.webp", sizes: [ { ml: "330 ml", price: 89 }, { ml: "620 ml", price: 145 } ] },
+      { pack: "Can",    img: "img/beer-budweiser-can.webp", sizes: [ { ml: "500 ml", price: 130 } ] },
+      { pack: "Bottle", img: "img/beer-budweiser.webp", sizes: [ { ml: "620 ml", price: 145 } ] },
     ] },
   // ---- Beer Asahi ----
-  { id: "id_beer_asahi", name: "Beer Asahi", cat: "beer", origin: "intl", img: "img/beer-asahi.png",
+  { id: "id_beer_asahi", name: "Beer Asahi", cat: "beer", origin: "intl", img: "img/330-asahi.jpg",
     variants: [
       { pack: "Can",    img: "img/beer-asahi-can.png", sizes: [ { ml: "490 ml", price: 115 } ] },
-      { pack: "Bottle", img: "img/beer-asahi.png", sizes: [ { ml: "330 ml", price: 100 }, { ml: "620 ml", price: 150 } ] },
+      { pack: "Bottle", sizes: [ { ml: "330 ml", price: 100, img: "img/330-asahi.jpg" }, { ml: "620 ml", price: 150, img: "img/Asahi_620.jpg" } ] },
     ] },
   // ---- Nicotine ----
   { id: "id_nic_camel", name: "Cigarettes Camel", cat: "nicotine", img: "img/cigarettes-camel.png",

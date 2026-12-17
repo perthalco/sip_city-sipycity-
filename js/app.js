@@ -495,7 +495,9 @@ function initShop() {
     if (state.sort === "name")       list.sort((a, b) => a.name.localeCompare(b.name));
 
     grid.innerHTML = list.map((p) => {
-      const initialImg = hasVariants(p) && p.variants[0]?.img ? p.variants[0].img : p.img;
+      const initialImg = hasVariants(p)
+        ? (p.variants[0]?.sizes?.[0]?.img || p.variants[0]?.img || p.img)
+        : p.img;
       const icon = `
         <div class="product-card__icon">${
           initialImg
@@ -574,16 +576,21 @@ function initShop() {
         const { vi, si } = current();
         priceEl.textContent = fmt(p.variants[vi].sizes[si].price);
       };
+      const syncImage = () => {
+        const { vi, si } = current();
+        const imgEl = $(`#product-img-${esc(p.id)}`);
+        const v = p.variants[vi];
+        const src = (v.sizes[si] && v.sizes[si].img) || v.img || p.img;
+        if (imgEl && src) imgEl.src = src;
+      };
 
       $$(`input[name="pack_${p.id}"]`, card).forEach((r) =>
         r.addEventListener("change", () => {
           $$(".variant-sizes", card).forEach((row) => (row.hidden = row.dataset.pack !== r.value));
-          const vi = Number(r.value);
-          const imgEl = $(`#product-img-${esc(p.id)}`);
-          if (imgEl && p.variants[vi].img) imgEl.src = p.variants[vi].img;
+          syncImage();
           syncPrice();
         }));
-      $$(".variant-sizes input", card).forEach((r) => r.addEventListener("change", syncPrice));
+      $$(".variant-sizes input", card).forEach((r) => r.addEventListener("change", () => { syncImage(); syncPrice(); }));
 
       const btn = $("[data-add-variant]", card);
       btn.addEventListener("click", () => {
